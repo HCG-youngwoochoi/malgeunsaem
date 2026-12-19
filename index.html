@@ -160,13 +160,10 @@ h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:900;letter-spacing:-.03em;line
 .hours tr.off td:last-child{color:#fca5a5}
 .hours .note{position:relative;z-index:1;margin-top:22px;font-size:.86rem;color:#86a6ba}
 .loc{border-radius:28px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;background:var(--bg)}
-.map{position:relative;flex:1;min-height:260px;background:#dfeaf0;overflow:hidden;display:block}
-.map svg{position:absolute;inset:0;width:100%;height:100%}
-.map .pin{position:absolute;left:50%;top:48%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
-.map .pin .lab{background:var(--navy);color:#fff;padding:8px 14px;border-radius:10px;font-weight:700;font-size:.9rem;white-space:nowrap;box-shadow:0 10px 24px rgba(6,24,42,.35)}
-.map .pin .stem{width:2px;height:18px;background:var(--navy)}
-.map .pin .pt{width:16px;height:16px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 0 0 8px rgba(20,184,166,.25)}
-.map .open{position:absolute;right:16px;bottom:16px;background:#fff;padding:10px 14px;border-radius:12px;font-weight:700;font-size:.86rem;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.map{position:relative;display:block;background:#eaf1f5}
+.map svg{display:block;width:100%;height:auto}
+.map .open{position:absolute;left:16px;top:16px;background:#fff;padding:9px 13px;border-radius:12px;font-weight:700;font-size:.82rem;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.map-note{font-size:.8rem;color:var(--sub);padding:10px 18px 0;background:#fff}
 .loc-info{padding:30px 32px;background:#fff;display:grid;gap:16px}
 .row{display:flex;gap:18px;align-items:flex-start}
 .row .k{flex:0 0 70px;font-size:.85rem;font-weight:700;color:var(--teal);letter-spacing:.08em;padding-top:2px}
@@ -400,20 +397,82 @@ footer{background:var(--navy);color:#86a6ba;padding:60px 0 50px;font-size:.9rem}
         <p class="note">※ 공휴일·명절 영업시간은 다를 수 있습니다. 방문 전 전화로 확인해 주세요.</p>
       </div>
       <div class="loc reveal d1">
-        <a class="map" href="https://naver.me/5Yo0tDcU" target="_blank" rel="noopener" aria-label="네이버 지도에서 위치 보기">
-          <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="600" height="300" fill="#e6eff4"/>
-            <g fill="#d3e2ea"><rect x="20" y="20" width="130" height="90" rx="8"/><rect x="170" y="20" width="110" height="90" rx="8"/><rect x="360" y="20" width="100" height="90" rx="8"/><rect x="480" y="20" width="110" height="90" rx="8"/><rect x="20" y="180" width="130" height="100" rx="8"/><rect x="170" y="180" width="110" height="100" rx="8"/><rect x="360" y="180" width="100" height="100" rx="8"/><rect x="480" y="180" width="110" height="100" rx="8"/></g>
-            <rect x="0" y="125" width="600" height="40" fill="#fff"/>
-            <rect x="295" y="0" width="50" height="300" fill="#fff"/>
-            <path d="M0 145h600" stroke="#f2c14e" stroke-width="2" stroke-dasharray="14 10"/>
-            <path d="M320 0v300" stroke="#e1e9ee" stroke-width="2" stroke-dasharray="10 8"/>
-            <text x="30" y="150" font-size="12" fill="#6b8496" font-family="Pretendard,sans-serif" font-weight="700">장승배기로</text>
-            <rect x="362" y="58" width="96" height="30" rx="6" fill="#fff"/><text x="410" y="78" text-anchor="middle" font-size="12" fill="#c0392b" font-family="Pretendard,sans-serif" font-weight="700">청화병원</text>
+        <a class="map" href="https://naver.me/5Yo0tDcU" target="_blank" rel="noopener" aria-label="네이버 지도에서 맑은샘약국 위치 보기">
+          <svg viewBox="0 0 600 440" role="img" aria-label="장승배기역 6번 출구에서 장승배기로를 따라 약 200m, 청화병원 옆 맑은샘약국 약도">
+            <defs>
+              <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#06182a" flood-opacity=".22"/></filter>
+              <linearGradient id="phg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+              <pattern id="cw" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="#fff"/></pattern>
+            </defs>
+            <rect width="600" height="440" fill="#eaf1f5"/>
+            <!-- park -->
+            <rect x="24" y="24" width="170" height="120" rx="14" fill="#d7ecd9"/>
+            <g fill="#a9d6ae"><circle cx="60" cy="62" r="13"/><circle cx="95" cy="98" r="16"/><circle cx="140" cy="60" r="12"/><circle cx="160" cy="112" r="10"/></g>
+            <!-- blocks west -->
+            <g fill="#d5e2ea">
+              <rect x="24" y="160" width="170" height="130" rx="12"/>
+              <rect x="24" y="376" width="170" height="64" rx="12"/>
+              <rect x="402" y="376" width="174" height="64" rx="12"/>
+              <rect x="470" y="24" width="106" height="110" rx="12"/>
+              <rect x="470" y="150" width="106" height="140" rx="12"/>
+              <rect x="210" y="24" width="70" height="80" rx="10"/>
+              <rect x="210" y="120" width="70" height="170" rx="10"/>
+            </g>
+            <!-- roads -->
+            <rect x="290" y="0" width="96" height="440" fill="#fff"/>
+            <rect x="0" y="300" width="600" height="66" fill="#fff"/>
+            <path d="M338 0V300M338 366V440" stroke="#f2c14e" stroke-width="3" stroke-dasharray="16 12"/>
+            <path d="M0 333H290M386 333H600" stroke="#f2c14e" stroke-width="3" stroke-dasharray="16 12"/>
+            <!-- crosswalks -->
+            <rect x="292" y="284" width="92" height="12" fill="url(#cw)" opacity=".0"/>
+            <g fill="#dfe8ee"><rect x="296" y="286" width="84" height="10"/><rect x="296" y="370" width="84" height="10"/><rect x="274" y="306" width="10" height="54"/><rect x="392" y="306" width="10" height="54"/></g>
+            <g fill="#fff"><rect x="300" y="286" width="7" height="10"/><rect x="314" y="286" width="7" height="10"/><rect x="328" y="286" width="7" height="10"/><rect x="342" y="286" width="7" height="10"/><rect x="356" y="286" width="7" height="10"/><rect x="370" y="286" width="7" height="10"/></g>
+            <!-- road labels -->
+            <text x="318" y="100" transform="rotate(-90 318 100)" text-anchor="middle" dy="5" font-size="13" font-weight="700" fill="#8aa0b0" font-family="Pretendard,sans-serif" letter-spacing="2">장승배기로</text>
+            <text x="110" y="326" text-anchor="middle" font-size="13" font-weight="700" fill="#8aa0b0" font-family="Pretendard,sans-serif" letter-spacing="2">상도로</text>
+            <text x="300" y="20" font-size="11" fill="#9db0bd" font-family="Pretendard,sans-serif">↑ 노량진 방면</text>
+            <!-- hospital -->
+            <rect x="400" y="40" width="58" height="110" rx="10" fill="#fff" stroke="#f3c7c2" stroke-width="2"/>
+            <rect x="420" y="70" width="18" height="6" rx="2" fill="#e05a4f"/><rect x="426" y="64" width="6" height="18" rx="2" fill="#e05a4f"/>
+            <text x="429" y="112" text-anchor="middle" font-size="13" font-weight="800" fill="#c0392b" font-family="Pretendard,sans-serif">청화</text>
+            <text x="429" y="128" text-anchor="middle" font-size="13" font-weight="800" fill="#c0392b" font-family="Pretendard,sans-serif">병원</text>
+            <!-- pharmacy building -->
+            <rect x="400" y="160" width="58" height="62" rx="10" fill="url(#phg)" filter="url(#sh)"/>
+            <path d="M429 172s-11 12-11 19a11 11 0 0 0 22 0c0-7-11-19-11-19z" fill="#06182a"/>
+            <path d="M424 191h10M429 186v10" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round"/>
+            <!-- route -->
+            <path d="M398 296 V244 Q398 232 404 228" fill="none" stroke="#14b8a6" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>
+            <!-- station -->
+            <g filter="url(#sh)">
+              <rect x="236" y="390" width="150" height="38" rx="19" fill="#06182a"/>
+              <circle cx="258" cy="409" r="12" fill="#747f00"/>
+              <text x="258" y="414" text-anchor="middle" font-size="14" font-weight="900" fill="#fff" font-family="Pretendard,sans-serif">7</text>
+              <text x="320" y="414" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" font-family="Pretendard,sans-serif">장승배기역</text>
+            </g>
+            <!-- exit 6 -->
+            <g filter="url(#sh)">
+              <rect x="402" y="296" width="64" height="30" rx="8" fill="#747f00"/>
+              <text x="434" y="316" text-anchor="middle" font-size="13" font-weight="800" fill="#fff" font-family="Pretendard,sans-serif">6번 출구</text>
+            </g>
+            <!-- distance chip -->
+            <g filter="url(#sh)">
+              <rect x="476" y="236" width="104" height="44" rx="12" fill="#fff"/>
+              <text x="528" y="255" text-anchor="middle" font-size="13" font-weight="800" fill="#0f766e" font-family="Pretendard,sans-serif">약 200m</text>
+              <text x="528" y="271" text-anchor="middle" font-size="11" font-weight="600" fill="#5d6f7d" font-family="Pretendard,sans-serif">도보 약 3분</text>
+            </g>
+            <!-- pharmacy label -->
+            <g filter="url(#sh)">
+              <rect x="226" y="166" width="150" height="50" rx="14" fill="#06182a"/>
+              <path d="M376 184l14 7-14 7z" fill="#06182a"/>
+              <text x="301" y="188" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Pretendard,sans-serif">맑은샘약국</text>
+              <text x="301" y="206" text-anchor="middle" font-size="11" font-weight="600" fill="#7dd3fc" font-family="Pretendard,sans-serif">장승배기로 110</text>
+            </g>
+            <!-- compass -->
+            <g transform="translate(556 404)"><circle r="20" fill="#fff" filter="url(#sh)"/><path d="M0-13L6 4H-6z" fill="#e05a4f"/><path d="M0 13L6 4H-6z" fill="#c5d3dc"/><text y="-23" text-anchor="middle" font-size="10" font-weight="800" fill="#5d6f7d" font-family="Pretendard,sans-serif">N</text></g>
           </svg>
-          <div class="pin"><span class="lab">맑은샘약국</span><span class="stem"></span><span class="pt"></span></div>
-          <span class="open">네이버 지도에서 열기 ↗</span>
+          <span class="open">네이버 지도에서 크게 보기 ↗</span>
         </a>
+        <p class="map-note">※ 이해를 돕기 위한 약도예요. 정확한 위치는 지도 앱에서 확인해 주세요.</p>
         <div class="loc-info">
           <div class="row"><span class="k">ADDRESS</span><span class="v">서울 동작구 장승배기로 110<small>지번: 노량진동 311-46</small></span></div>
           <div class="row"><span class="k">SUBWAY</span><span class="v">7호선 장승배기역 6번 출구에서 약 200m<small>청화병원 옆에 있습니다</small></span></div>
